@@ -1,5 +1,5 @@
 {
-  description = "Tiny but fast CLI for streaming statistics";
+  description = "Fast streaming statistics calculator for numerical data";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";

@@ -3,6 +3,13 @@ name = "statline"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
+description = "Fast streaming statistics calculator for numerical data"
+homepage = "https://github.com/matthewahiles/statline"
+repository = "https://github.com/matthewahiles/statline"
+authors = ["Matthew Hiles <matthewahiles@gmail.com>"]
+keywords = ["statistics", "cli", "streaming", "data", "math"]
+categories = ["command-line-utilities", "mathematics"]
+readme = "README.md"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
